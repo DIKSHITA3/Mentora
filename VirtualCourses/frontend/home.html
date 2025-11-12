@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mentora - Home</title>
+  <link rel="icon" type="image/jpg" href="logo.jpg">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      color: #333;
+      position: relative;
+      overflow-x: hidden;
+      background: url('https://wallpaper.forfun.com/fetch/b8/b89bbbd355a0ea461ed1611da816de80.jpeg') no-repeat center center/cover;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(200,200,200,0.3);
+      backdrop-filter: blur(8px);
+      z-index: 0;
+    }
+
+    header {
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(47, 54, 64, 0.9);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header a.logo {
+      display: flex;
+      align-items: center;
+      gap: 10px; 
+      text-decoration: none;
+    }
+
+    header a.logo img {
+      height: 50px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    header a.logo .logo-text {
+      font-size: 28px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    nav a, nav button {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    nav a:hover, nav button:hover { color: #00a8ff; }
+
+    main {
+      position: relative;
+      z-index: 1;
+      padding: 60px 50px;
+      display: flex;
+      flex-direction: column;
+      gap: 80px;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .hero .content {
+      max-width: 500px;
+      background: rgba(255,255,255,0.85);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .hero .content h2 { font-size: 38px; margin-bottom: 15px; color: #2f3640; }
+    .hero .content p { font-size: 18px; margin-bottom: 30px; color: #555; }
+
+    .hero .btn {
+      padding: 12px 25px;
+      margin: 0 10px 10px 0;
+      background: #2f3640;
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .hero .btn:hover { background: #353b48; }
+
+    .hero .images {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .hero .images img {
+      width: 300px;
+      border-radius: 12px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    }
+
+    section {
+      background: rgba(255,255,255,0.85);
+      padding: 50px;
+      border-radius: 12px;
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    section h2 { font-size: 32px; margin-bottom: 20px; text-align: center; }
+    section p { font-size: 18px; margin-bottom: 15px; text-align: center; color: #555; }
+
+    .benefits, .who-can-use {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card {
+      flex: 1 1 250px;
+      background: #f1f2f6;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .card h3 { margin-bottom: 10px; font-size: 20px; color: #2f3640; }
+    .card p { font-size: 16px; color: #555; }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: rgba(47, 54, 64, 0.9);
+      color: #fff;
+      font-size: 14px;
+    }
+
+    @media(max-width: 768px){
+      .hero { flex-direction: column; align-items: center; }
+      .hero .images img { width: 250px; }
+      main { padding: 40px 20px; gap: 50px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <header>
+    <a href="home.html" class="logo">
+      <img src="logo.jpg" alt="Mentora Logo">
+      <span class="logo-text">Mentora</span>
+    </a>
+    <nav>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+      <button onclick="logout()">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+  
+    <div class="hero">
+      <div class="content">
+        <h2>Welcome to Mentora</h2>
+        <p>Your Virtual Learning Platform to grow, connect, and succeed with expert teachers and mentors worldwide.</p>
+        <a href="signup.html" class="btn">Get Started</a>
+        <a href="login.html" class="btn">Login</a>
+      </div>
+      <div class="images">
+        <img src="https://images.squarespace-cdn.com/content/v1/56b1148fe707ebac7ac5d685/1659916527594-0QOSGRAEFR3ZKPAIRBKI/studying-ahead-1421056.jpg" alt="Learning">
+        <img src="https://images.pexels.com/photos/301920/pexels-photo-301920.jpeg?cs=srgb&dl=pexels-pixabay-301920.jpg&fm=jpg" alt="Students">
+      </div>
+    </div>
+
+   
+    <section>
+      <h2>About Mentora</h2>
+      <p>Mentora is a modern e-learning platform designed for students and professionals to learn at their own pace, connect with expert mentors, and explore new opportunities.</p>
+      <p>We focus on delivering quality content across programming, web development, AI, cloud computing, cybersecurity, and more.</p>
+    </section>
+
+   
+    <section>
+      <h2>Benefits of Using Mentora</h2>
+      <div class="benefits">
+        <div class="card">
+          <h3>Expert Mentors</h3>
+          <p>Learn from industry professionals with real-world experience.</p>
+        </div>
+        <div class="card">
+          <h3>Flexible Learning</h3>
+          <p>Access courses anytime, anywhere, and learn at your own pace.</p>
+        </div>
+        <div class="card">
+          <h3>Wide Range of Topics</h3>
+          <p>Explore multiple domains from coding to design and more.</p>
+        </div>
+        <div class="card">
+          <h3>Certificates</h3>
+          <p>Earn certificates to showcase your skills and achievements.</p>
+        </div>
+      </div>
+    </section>
+
+   
+    <section>
+      <h2>Who Can Use Mentora?</h2>
+      <div class="who-can-use">
+        <div class="card">
+          <h3>Students</h3>
+          <p>Enhance your learning outside classrooms and improve skills.</p>
+        </div>
+        <div class="card">
+          <h3>Professionals</h3>
+          <p>Upgrade your career with new skills and certifications.</p>
+        </div>
+        <div class="card">
+          <h3>Teachers & Mentors</h3>
+          <p>Share your knowledge and reach students worldwide.</p>
+        </div>
+        <div class="card">
+          <h3>Hobbyists</h3>
+          <p>Learn new things just for personal growth and curiosity.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Mentora | All Rights Reserved
+  </footer>
+
+  <script>
+    async function logout() {
+      try {
+        const res = await fetch("/api/auth/logout", { method: "POST" });
+        const data = await res.json();
+        alert(data.message);
+        window.location.href = "home.html";
+      } catch (err) {
+        alert("❌ Logout failed");
+      }
+    }
+  </script>
+</body>
+</html>

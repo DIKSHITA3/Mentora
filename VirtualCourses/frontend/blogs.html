@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mentora - Courses</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: #f5f6fa;
+      color: #2f3640;
+    }
+    header {
+      background: #2f3640;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    nav button {
+      background: #e84118;
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    nav button:hover {
+      background: #c23616;
+    }
+    main {
+      padding: 40px;
+    }
+    main h2 {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 30px;
+    }
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease-in-out;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 15px;
+    }
+    .card-content h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: #2f3640;
+    }
+    .card-content p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 12px;
+    }
+    .card-content a {
+      text-decoration: none;
+      background: #2f3640;
+      color: #fff;
+      padding: 8px 15px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .card-content a:hover {
+      background: #353b48;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #2f3640;
+      color: #fff;
+      font-size: 14px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mentora Courses</h1>
+    <nav>
+      <button onclick="logout()">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Choose Your Learning Path</h2>
+    <div class="courses">
+      <!-- 20 Course Cards -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRemfOsGnToNBlKsNYP69zv43ataC98LL_mtg&s" alt="Programming">
+        <div class="card-content">
+          <h3>Programming Basics</h3>
+          <p>Start your coding journey with beginner-friendly tutorials.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.pexels.com/photos/267582/pexels-photo-267582.jpeg?cs=srgb&dl=pexels-pixabay-267582.jpg&fm=jpg" alt="Web Development">
+        <div class="card-content">
+          <h3>Web Development</h3>
+          <p>Learn HTML, CSS, JavaScript, and build modern websites.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://www.ilovepdf.com/storage/blog/251-1693562052-Learning-styles-and-practical-study-tools-.png" alt="AI & ML">
+        <div class="card-content">
+          <h3>AI & Machine Learning</h3>
+          <p>Dive into artificial intelligence and machine learning concepts.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDnAKGN_wDJPYto-XGvXCSLbBPpyN2Y1otdg&s" alt="Cloud">
+        <div class="card-content">
+          <h3>Cloud Computing</h3>
+          <p>Understand the basics of cloud and deploy real-world apps.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0BKyZk7T4dZWB9sE7B3dxn0oSkYRnNTPh2A&s" alt="Cybersecurity">
+        <div class="card-content">
+          <h3>Cybersecurity</h3>
+          <p>Protect systems and networks from threats and attacks.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmMubznySTML7FgRgKxKEkOmBruOyvxYAR4Q&s" alt="Data Science">
+        <div class="card-content">
+          <h3>Data Science</h3>
+          <p>Learn to analyze data and generate insights using Python & R.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3LNwosd3MBZmUYCGt-xqQakw2RpiLyZ3LPw&s" alt="Mobile Apps">
+        <div class="card-content">
+          <h3>Mobile App Development</h3>
+          <p>Create Android & iOS apps with practical projects.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5CS_QUO8BINDzdhGPn1qLRNhvF3AYURRovw&s" alt="Blockchain">
+        <div class="card-content">
+          <h3>Blockchain</h3>
+          <p>Understand blockchain fundamentals and smart contracts.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTReySGlGPAS4p-qmwSG7Pj5KVvQiZvMNFwfw&s" alt="Digital Marketing">
+        <div class="card-content">
+          <h3>Digital Marketing</h3>
+          <p>Learn SEO, social media marketing, and growth strategies.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://iso.500px.com/wp-content/uploads/2016/03/pedroquintela-1500x844.jpg" alt="Photography">
+        <div class="card-content">
+          <h3>Photography</h3>
+          <p>Master photography techniques and editing skills.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKZLrQZvvbeRlU-p_iPXZKf47jDC3yys4XrA&s" alt="Finance">
+        <div class="card-content">
+          <h3>Finance & Accounting</h3>
+          <p>Learn financial management, accounting basics, and investments.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://img.freepik.com/free-vector/hand-drawn-language-compositio_23-2147869886.jpg" alt="Languages">
+        <div class="card-content">
+          <h3>Languages</h3>
+          <p>Pick up new languages with interactive lessons and practice.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://s3-ap-south-1.amazonaws.com/ricedigitals3bucket/AUPortalContent/2023/07/25174434/efc290acf4d2f1573b4a87aa3999508b.png" alt="Robotics">
+        <div class="card-content">
+          <h3>Robotics</h3>
+          <p>Learn robotics, electronics, and automation concepts.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXfwwrCyo0eRK_GgTREUxm-pnCGzFLmN88xA&s" alt="Game Development">
+        <div class="card-content">
+          <h3>Game Development</h3>
+          <p>Create games using Unity, Unreal Engine, and coding skills.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ6EESTdhgqz_OW5KrZWcHABkXcMb-OGg1Ow&s" alt="AI Robotics">
+        <div class="card-content">
+          <h3>AI Robotics</h3>
+          <p>Combine AI with robotics for smart automation projects.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://inc42.com/cdn-cgi/image/quality=75/https://asset.inc42.com/2021/01/HealthTech-Feature.jpg" alt="Health Tech">
+        <div class="card-content">
+          <h3>Health Technology</h3>
+          <p>Explore healthcare innovations and technology integration.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo-WziMmeS6ppZmxObqaXTGa3eG5lrAEJOYQ&s" alt="EdTech">
+        <div class="card-content">
+          <h3>EdTech</h3>
+          <p>Learn about educational technologies and digital learning tools.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPtKt6AfhtBb_mghPcwv9yN2mh6ladnlAD-g&s" alt="Network Security">
+        <div class="card-content">
+          <h3>Network Security</h3>
+          <p>Protect networks and data from cyber threats.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://hystax.com/wp-content/uploads/2024/01/Advantages-and-limitations-of-embracing-AWS-as-a-cloud-infrastructure.webp" alt="Cloud Advanced">
+        <div class="card-content">
+          <h3>Advanced Cloud Computing</h3>
+          <p>Master cloud deployment, AWS, Azure, and scalability.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_rnNoqn349bm8Pm3fo3ztnO93YBXK2Lp0RQ&s" alt="Deep Learning">
+        <div class="card-content">
+          <h3>Deep Learning</h3>
+          <p>Understand neural networks and AI deep learning techniques.</p>
+          <a href="#">Explore</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Mentora | All Rights Reserved
+  </footer>
+
+  <script>
+    function logout() {
+      localStorage.removeItem("user");
+      window.location.href = "home.html";
+    }
+  </script>
+</body>
+</html>
